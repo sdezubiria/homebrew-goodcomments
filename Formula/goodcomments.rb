@@ -2,7 +2,7 @@ class Goodcomments < Formula
   desc "Feedback tracker at your screen edge: open, fixed by agents, checked by you"
   homepage "https://github.com/sdezubiria/goodcomments"
   url "https://github.com/sdezubiria/goodcomments/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "04d23b5dbd1c740052c8c01866fc71b1a11245edd00df7b1889f4df8d61d2f09"
+  sha256 "3ff728e1b5479539694c14432dacaa986d05a363a04cef91d15cca50877cedd3"
   license "MIT"
 
   depends_on :macos
